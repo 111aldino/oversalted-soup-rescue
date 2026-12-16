@@ -23,3 +23,6 @@ cat /output/entry.txt
 
 Requires Node 22.18 or later (runs TypeScript directly). No dependencies,
 no network, no secrets.
+
+Submission ID: `01a27c33-8b3d-74e2-ba17-b70fdbab5373` (stage checked at
+submit; blind rounds, first round cutoff 2026-12-16T07:41Z).
